@@ -1,0 +1,44 @@
+{
+  "name": "create-project",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "build-custom": "next build && node copy-build-files.js",
+    "start": "next start",
+    "lint": "next lint",
+    "setup-db": "node src/lib/setup-db.js",
+    "update-db": "node update-db.js",
+    "update-db-sales": "node update-db-sales.js",
+    "update-db-valet": "node src/scripts/add-is-valet-column.js",
+    "dev:log": "next dev > server.log 2>&1"
+  },
+  "keywords": [],
+  "dependencies": {
+    "@faker-js/faker": "^9.8.0",
+    "@vercel/postgres": "^0.10.0",
+    "axios": "^1.10.0",
+    "csv-writer": "^1.6.0",
+    "date-fns": "^3.6.0",
+    "dotenv": "^16.5.0",
+    "next": "14.1.0",
+    "pg": "^8.16.0",
+    "pg-promise": "^11.13.0",
+    "react": "18.2.0",
+    "react-big-calendar": "^1.19.4",
+    "react-calendar": "^5.1.0",
+    "react-dom": "18.2.0",
+    "react-icons": "^5.5.0",
+    "react-to-print": "^3.1.0",
+    "sqlite3": "^5.1.7",
+    "supabase": "^2.26.9"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.0.1",
+    "eslint": "9.28.0",
+    "eslint-config-next": "15.3.3",
+    "postcss": "^8",
+    "tailwindcss": "^3.3.0"
+  }
+}
